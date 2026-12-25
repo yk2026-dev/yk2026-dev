@@ -1,8 +1,8 @@
 ## Profile
 
 ### Skills 💻📂
-HTML / CSS / JavaScript / jQuery<br>
-Illustrator / Photoshop / Figma
+Coding: HTML / CSS / JavaScript / jQuery<br>
+Design: Illustrator / Photoshop / Figma
 
 ### Learning 📚✍️
 JavaScript / (TypeScript)
