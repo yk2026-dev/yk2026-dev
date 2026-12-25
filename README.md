@@ -1,6 +1,16 @@
-## Hi there 👋
+## Profile
+
+### Skills 💻📂
+HTML / CSS / JavaScript / jQuery<br>
+Illustrator / Photoshop / Figma
+
+### Learning 📚✍️
+JavaScript / (TypeScript)
+
 
 <!--
+## Hi there 👋
+
 **yk2026-dev/yk2026-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
